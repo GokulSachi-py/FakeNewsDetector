@@ -29,7 +29,7 @@ A comprehensive fake news detection system that analyzes news articles for authe
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/GokulSachi-py/FakeNewsDetector
 cd fake-news-detector
 ```
 
